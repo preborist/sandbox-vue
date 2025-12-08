@@ -19,6 +19,7 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.1.17",
+    "dayjs": "^1.11.19",
     "pinia": "^3.0.4",
     "tailwind-merge": "^3.4.0",
     "tailwindcss": "^4.1.17",
@@ -36,6 +37,7 @@
     "@vue/tsconfig": "^0.8.1",
     "eslint": "^9.39.1",
     "eslint-plugin-oxlint": "~1.29.0",
+    "eslint-plugin-simple-import-sort": "^12.1.1",
     "eslint-plugin-vue": "~10.5.1",
     "jiti": "^2.6.1",
     "npm-run-all2": "^8.0.4",

@@ -11,15 +11,9 @@ defineProps<{ title: string }>()
         <RouterLink to="/" class="hover:text-blue-300" active-class="font-bold text-blue-400"
           >Stopwatch</RouterLink
         >
-        <!-- <NavLink to="/" className="{({" isActive })="">
-          (isActive ? 'font-bold text-blue-400' : 'hover:text-blue-300')} end> Stopwatch
-        </NavLink>
-        <NavLink to="/weather" className="{({" isActive })="">
-          (isActive ? 'font-bold text-blue-400' : 'hover:text-blue-300')}> Weather
-        </NavLink>
-        <NavLink to="/planner" className="{({" isActive })="">
-          (isActive ? 'font-bold text-blue-400' : 'hover:text-blue-300')}> Planner
-        </NavLink> -->
+        <RouterLink to="/planner" class="hover:text-blue-300" active-class="font-bold text-blue-400"
+          >Planner</RouterLink
+        >
       </nav>
     </div>
   </header>
