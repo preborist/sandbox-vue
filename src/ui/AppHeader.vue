@@ -11,6 +11,9 @@ defineProps<{ title: string }>()
         <RouterLink to="/" class="hover:text-blue-300" active-class="font-bold text-blue-400"
           >Stopwatch</RouterLink
         >
+        <RouterLink to="/weather" class="hover:text-blue-300" active-class="font-bold text-blue-400"
+          >Weather</RouterLink
+        >
         <RouterLink to="/planner" class="hover:text-blue-300" active-class="font-bold text-blue-400"
           >Planner</RouterLink
         >

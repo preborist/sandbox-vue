@@ -72,6 +72,13 @@ export const Edit: FunctionalComponent<Props> = (props) =>
     }),
   )
 
+export const North: FunctionalComponent<Props> = (props) =>
+  h(SVG, props, () =>
+    h('path', {
+      d: 'M440-80v-647L256-544l-56-56 280-280 280 280-56 57-184-184v647h-80Z',
+    }),
+  )
+
 export const Save: FunctionalComponent<Props> = (props) =>
   h(SVG, props, () =>
     h('path', {
@@ -86,6 +93,7 @@ const Icons = {
   Close,
   Delete,
   Edit,
+  North,
   Save,
 }
 
